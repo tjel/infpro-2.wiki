@@ -15,7 +15,7 @@ Program pobiera dane wejściowe bezpośrednio podczas wywołania poprzez paramet
 * Moduł tworzący reprezentację graficzną na chwilę obecną nie działa
 
 ## Przykadowa reprezentacja graficzna
-
+![](http://pokazywarka.pl/brr5ur/)
 
 ## Autorzy
 * Mateusz Mazur
